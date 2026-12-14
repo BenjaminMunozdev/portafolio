@@ -297,26 +297,6 @@ section {
   white-space: nowrap;
 }
 
-/* Tarjeta de LocalMind: resumen técnico con el mismo look de terminal. */
-.project-terminal {
-  height: 180px;
-  background: #121212;
-  border: 1px solid var(--border);
-  padding: 18px 20px;
-  margin-bottom: 28px;
-  font-size: 11px;
-  line-height: 1.75;
-  color: var(--accent);
-  overflow-x: auto;
-}
-
-.project-terminal p { white-space: pre; }
-
-.project-terminal .t-prompt { color: #d97757; }
-.project-terminal .t-key { color: var(--muted); }
-.project-terminal .t-cursor { animation: blink 1.1s steps(1) infinite; }
-
-@keyframes blink { 50% { opacity: 0; } }
 
 .project-desc {
   font-size: 12px;
@@ -611,7 +591,6 @@ footer span {
 
 @media (max-width: 480px) {
   .project-card { padding: 28px 20px; }
-  .project-terminal { font-size: 9.5px; padding: 14px; }
   .hero-title { font-size: 42px; }
   .contact-heading { font-size: 28px; }
 }

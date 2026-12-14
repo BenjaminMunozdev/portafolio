@@ -115,24 +115,21 @@
           <div class="project-card fade-in">
             <div>
               <p class="project-number">03</p>
-              <div class="project-terminal" aria-hidden="true">
-                <p><span class="t-prompt">$</span> localmind</p>
-                <p><span class="t-key">motor local</span>   llama.cpp · modelos .gguf · sin conexión</p>
-                <p><span class="t-key">motor remoto</span>  API compatible con OpenAI · streaming SSE</p>
-                <p><span class="t-key">claves</span>        cifradas con Android Keystore</p>
-                <p><span class="t-key">búsqueda</span>      [BUSCAR:consulta] → DuckDuckGo → RAG</p>
-                <p><span class="t-key">segundo plano</span> servicio en primer plano + wake lock</p>
-                <p><span class="t-prompt">$</span> <span class="t-cursor">_</span></p>
+              <div class="project-gallery">
+                <img src="/assets/img/localmind_chat.jpg" alt="LocalMind respondiendo con un bloque de código usando un modelo local" loading="lazy">
+                <img src="/assets/img/localmind_busqueda.jpg" alt="LocalMind respondiendo con búsqueda web y fuentes" loading="lazy">
+                <img src="/assets/img/localmind_modelos.jpg" alt="Pantalla de modelos instalados en el teléfono" loading="lazy">
               </div>
               <h3 class="project-title">LocalMind <span class="project-status">código abierto</span></h3>
-              <p class="project-desc">Cliente de IA para Android con estética de terminal. Ejecuta modelos de lenguaje dentro del teléfono, sin conexión, o usa cualquier proveedor en la nube (OpenRouter, Groq, Gemini, Ollama) con la clave del propio usuario. Incluye búsqueda web, historial y pruebas automatizadas con Jest.</p>
+              <p class="project-desc">Cliente de IA para Android que ejecuta modelos de lenguaje dentro del teléfono, sin conexión, con dos motores: llama.cpp para modelos .gguf y LiteRT-LM de Google con GPU, que llega a 25 tokens/s en un POCO F6. También usa proveedores en la nube compatibles con OpenAI con la clave del propio usuario, busca en la web citando fuentes y tiene pruebas automatizadas con Jest.</p>
             </div>
             <div class="project-card-bottom">
               <div class="project-tags">
                 <span class="tag">React Native</span>
                 <span class="tag">TypeScript</span>
-                <span class="tag">llama.rn</span>
                 <span class="tag">Kotlin</span>
+                <span class="tag">llama.cpp</span>
+                <span class="tag">LiteRT-LM</span>
                 <span class="tag">Jest</span>
               </div>
               <a href="https://github.com/BenjaminMunozdev/LocalMind" target="_blank" rel="noopener" class="project-arrow" aria-label="Ver el código de LocalMind en GitHub">↗</a>
@@ -190,6 +187,7 @@
               <ul class="exp-bullets">
                 <li>Pudú: app Android con React Native y TypeScript publicada en Google Play; motor de descarga y conversión en Python (yt-dlp, FFmpeg) vía Chaquopy, sin servidor externo.</li>
                 <li>FurioVR: app Android en Kotlin para usar apps del teléfono en visores VR, en prueba cerrada en Google Play.</li>
+                <li>LocalMind: cliente de IA para Android de código abierto que ejecuta modelos de lenguaje en el teléfono con llama.cpp y LiteRT-LM.</li>
                 <li>Ciclo completo: desarrollo, pruebas, ficha de Play Store y publicación.</li>
               </ul>
               <p class="exp-date">06/2026 – actualidad · Remoto</p>
